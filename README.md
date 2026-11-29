@@ -45,6 +45,10 @@ claude plugins marketplace add danielrosehill/Claude-Code-Plugins
 claude plugins install voicenotes@danielrosehill
 ```
 
+## Complementary plugins
+
+- [`transcription-pipeline`](https://github.com/danielrosehill/Transcription-Pipeline): Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe…
+
 ## License
 
 MIT
