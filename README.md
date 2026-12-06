@@ -41,8 +41,8 @@ After installing, run `/mcp`, select `voicenotes`, and choose **Authenticate**. 
 ## Installation
 
 ```bash
-claude plugins marketplace add danielrosehill/Claude-Code-Plugins
-claude plugins install voicenotes@danielrosehill
+claude plugins marketplace add danielrosehill/Claude-Code-Plugins-Archived
+claude plugins install voicenotes@danielrosehill-archived
 ```
 
 ## Complementary plugins
